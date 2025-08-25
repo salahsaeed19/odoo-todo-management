@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<odoo>
+
+    <menuitem
+        id="todo_management_menu_root"
+        name="To Do"
+        web_icon="todo_management/static/description/icon.png"
+    />
+
+    <menuitem
+        id="todo_management_menu_tasks"
+        name="To Do"
+        parent="todo_management_menu_root"
+    />
+
+</odoo>
